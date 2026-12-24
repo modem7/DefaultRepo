@@ -9,7 +9,8 @@ Blueprint/template for new repositories. Primarily targeting Linux-based project
 | File | What to change |
 |---|---|
 | `.wakatime-project` | Set the project name |
-| `.github/settings.yml` | Update repo name, description, homepage, topics |
+| `.github/settings.yml` | Update repo name, description, homepage, topics. Set `private: true` if the new repo is private, or the Settings app can make it public |
+| `.github/ISSUE_TEMPLATE/config.yml` | Point the security vulnerability `url` at the new repo, or reports go to DefaultRepo |
 | `renovate.json` | Usually nothing — extends the shared `modem7/renovate-config` preset. Override `assignees`/`labels`/`timezone` or add optional extras here if this repo needs something different |
 | `LICENSE` | Set the copyright year to the current year (format: `Copyright (c) <year> modem7`) |
 | `README.md` | Replace with actual documentation |
